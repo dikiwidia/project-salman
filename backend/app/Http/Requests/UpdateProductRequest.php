@@ -26,7 +26,7 @@ class UpdateProductRequest extends FormRequest
         return [
             'code' => ['sometimes', 'required', 'string', 'max:255', Rule::unique('products', 'code')->ignore($this->route('product'))],
             'name' => ['sometimes', 'required', 'string', 'max:255'],
-            'price' => ['sometimes', 'required', 'numeric', 'min:0', 'max:9999999999999.99'],
+            'price' => ['sometimes', 'required', 'numeric', 'min:200', 'max:9999999999999.99'],
             'expired_date' => ['sometimes', 'nullable', 'date'],
             'supplier_name' => ['sometimes', 'required', 'string', 'max:255'],
         ];

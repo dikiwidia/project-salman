@@ -27,6 +27,7 @@ class ProductResource extends JsonResource
             'supplier_name' => $this->supplier_name,
             'created_at' => $this->created_at,
             'updated_at' => $this->updated_at,
+            'message' => 'Sudah Diinput',
         ];
     }
 }
