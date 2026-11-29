@@ -58,7 +58,7 @@ const fields = [
   },
 ];
 
-async function submit() {
+const submit = async () => {
   isLoading.value = true;
   errors.value = {};
   errorMessage.value = "";
@@ -77,7 +77,7 @@ async function submit() {
   } finally {
     isLoading.value = false;
   }
-}
+};
 
 async function loadProduct() {
   isFetching.value = true;
